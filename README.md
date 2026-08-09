@@ -15,13 +15,6 @@ A product for turning entrepreneurial setbacks into structured, shareable post-m
 **Next.js · TypeScript · Convex · Clerk**  
 [View source](https://github.com/cavdarfr/flopfolio) · [Visit the project](https://flopfolio.com)
 
-### [SENED](https://www.sened.fr)
-
-A full-stack business platform connecting quotes, invoices, signatures, payments, documents, and reminders.
-
-**React · TypeScript · NestJS · Supabase · Stripe**  
-[Frontend](https://github.com/cavdarfr/frontend-sened) · [Backend](https://github.com/cavdarfr/backend-sened) · [Visit the project](https://www.sened.fr)
-
 ### [YouTube Comment Card](https://github.com/cavdarfr/youtubecommentcard)
 
 A customizable generator for turning YouTube comments into high-resolution image cards.

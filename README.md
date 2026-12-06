@@ -8,6 +8,13 @@ I work mainly with **TypeScript, React, Next.js, and Node.js**. I care about cle
 
 ## Selected public work
 
+### [outils.cavdar.dev](https://github.com/cavdarfr/outils)
+
+Free browser tools for images and documents: convert HEIC, WebP and AVIF photos to JPG or PNG, and watermark PDFs and document photos in batches. Files never leave the device. A strict CSP blocks connections to other domains, and end-to-end tests fail if a request reaches another origin.
+
+**Astro · TypeScript · Web Workers · Cloudflare · Playwright**  
+[View source](https://github.com/cavdarfr/outils) · [Try the tools](https://outils.cavdar.dev)
+
 ### [Flopfolio](https://github.com/cavdarfr/flopfolio)
 
 A product for turning entrepreneurial setbacks into structured, shareable post-mortems.
@@ -15,23 +22,9 @@ A product for turning entrepreneurial setbacks into structured, shareable post-m
 **Next.js · TypeScript · Convex · Clerk**  
 [View source](https://github.com/cavdarfr/flopfolio) · [Visit the project](https://flopfolio.com)
 
-### [YouTube Comment Card](https://github.com/cavdarfr/youtubecommentcard)
-
-A customizable generator for turning YouTube comments into high-resolution image cards.
-
-**Next.js · TypeScript · YouTube API · Puppeteer**  
-[View source](https://github.com/cavdarfr/youtubecommentcard) · [Try the app](https://youtubecommentcard.vercel.app)
-
-### [Webtoon Track](https://github.com/cavdarfr/webtoon-track)
-
-A personal dashboard for keeping track of favorite webtoons.
-
-**Next.js · TypeScript · Prisma · Clerk**  
-[View source](https://github.com/cavdarfr/webtoon-track) · [Try the app](https://webtoon-track.vercel.app)
-
 ## Core stack
 
-`TypeScript` · `JavaScript` · `React` · `Next.js` · `Node.js` · `NestJS` · `Convex` · `Supabase` · `Tailwind CSS`
+`TypeScript` · `JavaScript` · `React` · `Next.js` · `Node.js` · `NestJS` · `Convex` · `Supabase` · `Stripe` · `Astro` · `Cloudflare` · `Tailwind CSS`
 
 ## What I value
 
@@ -40,4 +33,4 @@ A personal dashboard for keeping track of favorite webtoons.
 - Interfaces that make complex workflows easier to understand
 - Small, observable improvements over speculative complexity
 
-Most of my client work and early product experiments remain private until they are ready to share.
+Code written for clients and for my family's business stays private. Case studies are on [my portfolio](https://cavdar.fr/en#works).
